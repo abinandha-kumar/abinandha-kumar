@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/night.svg" width="100%" alt="Mount Fuji under a starry sky"/>
+  <img src="./assets/scene.svg" width="600" alt="Animated torii gate and Mount Fuji at night"/>
 </p>
 
 <p align="center">
