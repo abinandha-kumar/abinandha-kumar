@@ -13,6 +13,7 @@
 
 ## 🌸 について · About Me
 
+- 🎓 B.Tech student at **SRM KTR**
 - 🚀 Currently building **[Nexora Agency](https://nexoraagencyai.in)**, websites for small businesses
 - 🌱 Exploring **quantitative finance, AI and ML**
 - 🤖 I build **trading bots** for fun
