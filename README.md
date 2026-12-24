@@ -1,66 +1,62 @@
-<p align="center">
-  <img src="./assets/banner.svg" width="100%" alt="Animated sakura night with Mount Fuji"/>
-</p>
+<p align="center"><img src="./assets/banner.svg" width="100%" alt="Animated sakura night with Mount Fuji"/></p>
+
+<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=900&color=E883A8&center=true&vCenter=true&width=700&lines=Abinandha+Kumar+%E2%80%A2+Building+Nexora+Agency;I+build+trading+bots+for+fun;Better+than+yesterday" alt="intro"/></p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=800&color=A8C7FA&center=true&vCenter=true&width=600&lines=Hey%2C+I'm+Abinandha+Kumar;Founder+of+Nexora+Agency;AI+Automation+%26+MQL5" alt="typing intro"/>
+<img src="https://img.shields.io/badge/📍_Chennai-daeef5?style=flat-square"/>
+<img src="https://img.shields.io/badge/Startup_%26_AI-ffb7c5?style=flat-square"/>
+<img src="https://img.shields.io/badge/Quant_Curious-d95b7a?style=flat-square"/>
+<img src="https://img.shields.io/badge/Mode-Ship_it-4a2030?style=flat-square"/>
 </p>
+
+<p align="center"><i>"My only real competitor is yesterday's me. Goal: never be the same twice."</i></p>
+
+## 🌸 について · About Me
+
+- 🚀 Currently building **[Nexora Agency](https://nexoraagencyai.in)**, websites for small businesses
+- 🌱 Exploring **quantitative finance, AI and ML**
+- 🤖 I build **trading bots** for fun
+- 💸 I want tech to create **real income**
+- 📫 Reach me at [sabinandha13@gmail.com](mailto:sabinandha13@gmail.com)
+
+---
+
+## 🛠️ 技術 · Tech Stack
+
+<p align="center"><img src="https://skillicons.dev/icons?i=c&theme=dark"/></p>
+<p align="center">
+<img src="https://img.shields.io/badge/MQL5-daeef5?style=flat-square"/>
+<img src="https://img.shields.io/badge/MetaTrader_5-ffb7c5?style=flat-square"/>
+<img src="https://img.shields.io/badge/n8n-d95b7a?style=flat-square&logo=n8n&logoColor=white"/>
+<img src="https://img.shields.io/badge/Ollama-4a2030?style=flat-square&logo=ollama&logoColor=white"/>
+<img src="https://img.shields.io/badge/Claude-ffb7c5?style=flat-square&logo=claude&logoColor=white"/>
+</p>
+
+---
+
+## 🚀 作品 · Featured Builds
+
+| Project | Description | Stack |
+|---|---|---|
+| [`trading-town`](https://github.com/abinandha-kumar/trading-town) | MetaTrader 5 trading bot experiments | `MQL5` · `Claude` |
+| `voice-assistant` | Local voice-controlled AI assistant | `Ollama` |
+| `automations` | Experimental AI workflows | `n8n` |
+| `ai-video` | Exploring AI video generation | `Claude` · `GPT Astra` |
+
+---
+
+## 🔗 リンク · Connect
 
 <p align="center">
-  <img src="https://img.shields.io/badge/📍_Chennai-0d1b2a?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Founder-Nexora_Agency-1b263b?style=flat-square"/>
-  <img src="https://img.shields.io/badge/B.Tech-SRM-415a77?style=flat-square"/>
+<a href="mailto:sabinandha13@gmail.com"><img src="https://img.shields.io/badge/EMAIL-ffb7c5?style=for-the-badge&logo=gmail&logoColor=4a2030"/></a>
+<a href="https://nexoraagencyai.in"><img src="https://img.shields.io/badge/WEBSITE-daeef5?style=for-the-badge"/></a>
+<a href="https://github.com/abinandha-kumar"><img src="https://img.shields.io/badge/GITHUB-d95b7a?style=for-the-badge&logo=github"/></a>
 </p>
 
-<p align="center"><i>Websites for small businesses · AI automation &amp; MQL5</i></p>
+---
 
-### ✨ About me
+## 🐍 活動 · Contribution Garden
 
-I'm a B.Tech student in Chennai who learns by building. I founded **Nexora Agency**, an early-stage venture building websites for small businesses, with a focus on US clients. I've also built and tested a range of trading bots in MetaTrader 5 using Claude, experimented with n8n AI automations and a local voice assistant, and I'm now exploring AI video generation.
+<p align="center"><img src="https://raw.githubusercontent.com/abinandha-kumar/abinandha-kumar/output/snake.svg" width="100%" alt="contribution snake"/></p>
 
-I'm open to connecting with builders, founders and students.
-
-### 💼 Experience
-
-**Founder, Nexora Agency**
-
-- Building websites for small businesses
-- Exploring cold call and email outreach to US businesses
-
-### 🚀 Projects
-
-| Project | About |
-|---|---|
-| MT5 Trading Bots (MQL5) | Built with Claude, tested in MetaTrader 5 |
-| n8n AI Automations | Experimental workflows |
-| Local AI Voice Assistant | Runs on Ollama |
-| AI Video Generation | Using Claude and GPT Astra |
-
-### 🛠️ Skills
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=c&theme=dark"/>
-</p>
-
-`Web Development` `AI Automation` `n8n` `MQL5` `MetaTrader 5` `C Programming` `AI Video Generation` `Cold Outreach`
-
-### 🎓 Education and leadership
-
-- **SRM Institute of Science and Technology**, B.Tech
-- Organiser, school farewell
-
-### 🔗 Connect
-
-<p align="center">
-  <a href="https://nexoraagencyai.in"><img src="https://img.shields.io/badge/WEBSITE-415a77?style=for-the-badge"/></a>
-  <a href="mailto:sabinandha13@gmail.com"><img src="https://img.shields.io/badge/EMAIL-1b263b?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://github.com/abinandha-kumar"><img src="https://img.shields.io/badge/GITHUB-0d1b2a?style=for-the-badge&logo=github"/></a>
-</p>
-
-### 🐍 Contribution galaxy
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/abinandha-kumar/abinandha-kumar/output/snake.svg" width="100%" alt="contribution snake"/>
-</p>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1b2a,100:778da9&height=120&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8f3f56,100:8fa0a8&height=120&section=footer" width="100%"/>
