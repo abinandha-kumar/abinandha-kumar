@@ -1,15 +1,16 @@
 <p align="center"><img src="./assets/banner.svg" width="100%" alt="Animated sakura night with Mount Fuji"/></p>
 
-<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=900&color=E883A8&center=true&vCenter=true&width=700&lines=Abinandha+Kumar+%E2%80%A2+Building+Nexora+Agency;I+build+trading+bots+for+fun;Better+than+yesterday" alt="intro"/></p>
+<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=900&color=E883A8&center=true&vCenter=true&width=700&lines=Welcome+to+my+page+%F0%9F%8C%B8;Monster+Energy+lover+%E2%9A%A1;Money+oriented+%F0%9F%92%B8;Building+Nexora+Agency" alt="intro"/></p>
 
 <p align="center">
 <img src="https://img.shields.io/badge/📍_Chennai-daeef5?style=flat-square"/>
 <img src="https://img.shields.io/badge/Startup_%26_AI-ffb7c5?style=flat-square"/>
 <img src="https://img.shields.io/badge/Quant_Curious-d95b7a?style=flat-square"/>
-<img src="https://img.shields.io/badge/Mode-Ship_it-4a2030?style=flat-square"/>
+<img src="https://img.shields.io/badge/Money_Oriented-4a2030?style=flat-square"/>
+<img src="https://img.shields.io/badge/Monster_Energy_Lover_%E2%9A%A1-d95b7a?style=flat-square"/>
 </p>
 
-<p align="center"><i>"My only real competitor is yesterday's me. Goal: never be the same twice."</i></p>
+<p align="center"><i>"Not here to beat anyone else. Just to be better than who I was yesterday."</i></p>
 
 ## 🌸 について · About Me
 
@@ -18,6 +19,7 @@
 - 🌱 Exploring **quantitative finance, AI and ML**
 - 🤖 I build **trading bots** for fun
 - 💸 I want tech to create **real income**
+- ⚡ Fuelled by **Monster Energy**
 - 📫 Reach me at [sabinandha13@gmail.com](mailto:sabinandha13@gmail.com)
 
 ---
