@@ -1,18 +1,18 @@
-<p align="center"><img src="./assets/banner.svg" width="100%" alt="Animated sakura night with Mount Fuji"/></p>
+<p align="center"><img src="./assets/banner-blue.svg" width="100%" alt="Animated blue night with Mount Fuji"/></p>
 
-<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=900&color=E883A8&center=true&vCenter=true&width=700&lines=Welcome+to+my+page+%F0%9F%8C%B8;Monster+Energy+lover+%E2%9A%A1;Money+oriented+%F0%9F%92%B8;Building+Nexora+Agency" alt="intro"/></p>
+<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=900&color=5B8DEF&center=true&vCenter=true&width=700&lines=Welcome+to+my+page+%F0%9F%8C%8C;Monster+Energy+lover+%E2%9A%A1;Money+oriented+%F0%9F%92%B8;Building+Nexora+Agency" alt="intro"/></p>
 
 <p align="center">
-<img src="https://img.shields.io/badge/📍_Chennai-daeef5?style=flat-square"/>
-<img src="https://img.shields.io/badge/Startup_%26_AI-ffb7c5?style=flat-square"/>
-<img src="https://img.shields.io/badge/Quant_Curious-d95b7a?style=flat-square"/>
-<img src="https://img.shields.io/badge/Money_Oriented-4a2030?style=flat-square"/>
-<img src="https://img.shields.io/badge/Monster_Energy_Lover_%E2%9A%A1-d95b7a?style=flat-square"/>
+<img src="https://img.shields.io/badge/📍_Chennai-0a1f44?style=flat-square"/>
+<img src="https://img.shields.io/badge/Startup_%26_AI-102a5c?style=flat-square"/>
+<img src="https://img.shields.io/badge/Quant_Curious-1b3a78?style=flat-square"/>
+<img src="https://img.shields.io/badge/Money_Oriented-0d2350?style=flat-square"/>
+<img src="https://img.shields.io/badge/Monster_Energy_Lover_%E2%9A%A1-1b3a78?style=flat-square"/>
 </p>
 
 <p align="center"><i>"Not here to beat anyone else. Just to be better than who I was yesterday."</i></p>
 
-## 🌸 について · About Me
+## 🌌 De Me · About Me
 
 - 🎓 B.Tech student at **SRM KTR**
 - 🚀 Currently building **[Nexora Agency](https://nexoraagencyai.in)**, websites for small businesses
@@ -24,20 +24,20 @@
 
 ---
 
-## 🛠️ 技術 · Tech Stack
+## 🛠️ Artes · Tech Stack
 
 <p align="center"><img src="https://skillicons.dev/icons?i=c&theme=dark"/></p>
 <p align="center">
-<img src="https://img.shields.io/badge/MQL5-daeef5?style=flat-square"/>
-<img src="https://img.shields.io/badge/MetaTrader_5-ffb7c5?style=flat-square"/>
-<img src="https://img.shields.io/badge/n8n-d95b7a?style=flat-square&logo=n8n&logoColor=white"/>
-<img src="https://img.shields.io/badge/Ollama-4a2030?style=flat-square&logo=ollama&logoColor=white"/>
-<img src="https://img.shields.io/badge/Claude-ffb7c5?style=flat-square&logo=claude&logoColor=white"/>
+<img src="https://img.shields.io/badge/MQL5-0a1f44?style=flat-square"/>
+<img src="https://img.shields.io/badge/MetaTrader_5-102a5c?style=flat-square"/>
+<img src="https://img.shields.io/badge/n8n-1b3a78?style=flat-square&logo=n8n&logoColor=white"/>
+<img src="https://img.shields.io/badge/Ollama-0d2350?style=flat-square&logo=ollama&logoColor=white"/>
+<img src="https://img.shields.io/badge/Claude-102a5c?style=flat-square&logo=claude&logoColor=white"/>
 </p>
 
 ---
 
-## 🚀 作品 · Featured Builds
+## 🚀 Opera · Featured Builds
 
 | Project | Description | Stack |
 |---|---|---|
@@ -48,18 +48,18 @@
 
 ---
 
-## 🔗 リンク · Connect
+## 🔗 Vincula · Connect
 
 <p align="center">
-<a href="mailto:sabinandha13@gmail.com"><img src="https://img.shields.io/badge/EMAIL-ffb7c5?style=for-the-badge&logo=gmail&logoColor=4a2030"/></a>
-<a href="https://nexoraagencyai.in"><img src="https://img.shields.io/badge/WEBSITE-daeef5?style=for-the-badge"/></a>
-<a href="https://github.com/abinandha-kumar"><img src="https://img.shields.io/badge/GITHUB-d95b7a?style=for-the-badge&logo=github"/></a>
+<a href="mailto:sabinandha13@gmail.com"><img src="https://img.shields.io/badge/EMAIL-102a5c?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://nexoraagencyai.in"><img src="https://img.shields.io/badge/WEBSITE-0a1f44?style=for-the-badge"/></a>
+<a href="https://github.com/abinandha-kumar"><img src="https://img.shields.io/badge/GITHUB-1b3a78?style=for-the-badge&logo=github"/></a>
 </p>
 
 ---
 
-## 🐍 活動 · Contribution Garden
+## 🐍 Hortus · Contribution Garden
 
 <p align="center"><img src="https://raw.githubusercontent.com/abinandha-kumar/abinandha-kumar/output/snake.svg" width="100%" alt="contribution snake"/></p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8f3f56,100:8fa0a8&height=120&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a1f44,100:1b3a78&height=120&section=footer" width="100%"/>
