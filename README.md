@@ -12,7 +12,7 @@
 
 <p align="center"><i>"Not here to beat anyone else. Just to be better than who I was yesterday."</i></p>
 
-## 🌌 De Me · About Me
+## 🌌 **DE VITA MEA** · About Me
 
 - 🎓 B.Tech student at **SRM KTR**
 - 🚀 Currently building **[Nexora Agency](https://nexoraagencyai.in)**, websites for small businesses
@@ -24,20 +24,7 @@
 
 ---
 
-## 🛠️ Artes · Tech Stack
-
-<p align="center"><img src="https://skillicons.dev/icons?i=c&theme=dark"/></p>
-<p align="center">
-<img src="https://img.shields.io/badge/MQL5-0a1f44?style=flat-square"/>
-<img src="https://img.shields.io/badge/MetaTrader_5-102a5c?style=flat-square"/>
-<img src="https://img.shields.io/badge/n8n-1b3a78?style=flat-square&logo=n8n&logoColor=white"/>
-<img src="https://img.shields.io/badge/Ollama-0d2350?style=flat-square&logo=ollama&logoColor=white"/>
-<img src="https://img.shields.io/badge/Claude-102a5c?style=flat-square&logo=claude&logoColor=white"/>
-</p>
-
----
-
-## 🚀 Opera · Featured Builds
+## 🚀 **OPERA MEA SELECTA** · Featured Builds
 
 | Project | Description | Stack |
 |---|---|---|
@@ -48,7 +35,7 @@
 
 ---
 
-## 🔗 Vincula · Connect
+## 🔗 **MECUM COMMUNICA** · Connect
 
 <p align="center">
 <a href="mailto:sabinandha13@gmail.com"><img src="https://img.shields.io/badge/EMAIL-102a5c?style=for-the-badge&logo=gmail&logoColor=white"/></a>
@@ -58,7 +45,7 @@
 
 ---
 
-## 🐍 Hortus · Contribution Garden
+## 🐍 **HORTUS LABORUM MEORUM** · Contribution Garden
 
 <p align="center"><img src="https://raw.githubusercontent.com/abinandha-kumar/abinandha-kumar/output/snake.svg" width="100%" alt="contribution snake"/></p>
 
